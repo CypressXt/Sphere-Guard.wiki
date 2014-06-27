@@ -8,9 +8,9 @@ You can follow here the (futur) development of Sphere-Guard
 | Publishing the MySQL database script                                                                     | Done √                |
 | Document all the api's functions                                                                         | Done √                |
 | Set up a demo website                                                                                    | Done √                |
-| Develope a mobile client application (IOS):                                                              | nearly finished   ... |
-| -- Release the application on the App Store                                                              | Not implemented yet X |
-| -- Document the mobile application                                                                       | Not implemented yet X |
+| Develope a mobile client application (IOS):                                                              | Done √                |
+| -- Release the application on the App Store                                                              | Done √                |
+| -- Document the mobile application                                                                       | In progress ...|
 | Develope a mobile client application (Android)                                                           | Not implemented yet X |
 | Develope a mobile client application (Windows Phone)                                                     | Not implemented yet X |
 | Manage to get normal volume information (not only lvm volume)                                            | Not implemented yet X |
