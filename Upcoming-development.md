@@ -3,27 +3,28 @@ You can follow here the (futur) development of Sphere-Guard
 
 ## General development
 
-| Feature                                                                                                  | Status                |
-| :------------------------------------------------------------------------------------------------------- |:----------------------|
-| Publishing the MySQL database script                                                                     | Done √                |
-| Document all the api's functions                                                                         | Done √                |
-| Set up a demo website                                                                                    | Done √                |
-| Develope a mobile client application (IOS):                                                              | In progress ... |
-| -- Release the application on the App Store                                                              | Done √          |
-| -- Document the mobile application                                                                       | In progress ...|
-| Develope a mobile client application (Android)                                                           | Not implemented yet X |
-| Develope a mobile client application (Windows Phone)                                                     | Not implemented yet X |
-| Manage to get normal volume information (not only lvm volume)                                            | Not implemented yet X |
+| Feature                                                         | Status                |
+| :-------------------------------------------------------------- |:----------------------|
+| Publishing the MySQL database script                            | Done √                |
+| Document all the api's functions                                | Done √                |
+| Set up a demo website                                           | Done √                |
+| Develope a mobile client application (IOS):                     | In progress ... |
+| -- Release the application on the App Store                     | Done √          |
+| -- Document the mobile application                              | In progress ...|
+| Develope a mobile client application (Android)                  | Not implemented yet X |
+| Develope a mobile client application (Windows Phone)            | Not implemented yet X |
+| Manage to get normal volume information (not only lvm volume)   | Not implemented yet X |
 
 ## API
 
-| Feature                                                                                                  | Status                |
-| :------------------------------------------------------------------------------------------------------- |:----------------------|
-| Get all you'r watched server (Hostname, IP, actual cpu & ram & disk usage)                               | Operational √         |
-| Get all measures saved by server                                                                         | Operational √         |
-| Get all measures saved by host for last past 24h                                                         | Operational √         |
-| Get all measures saved by host for a chosen period of time                                               | Not implemented yet X |
-| Return getInfoByHost in JSON                                                                             | Operational √         |
+| Feature                                                         | Status                |
+| :---------------------------------------------------------------|:----------------------|
+| Get all you'r watched server (Hostname, IP, actual cpu & ram & disk usage)   | Operational √         |
+| Get all measures saved by server                                             | Operational √         |
+| Get all measures saved by host for last past 24h                             | Operational √         |
+| Get all measures saved by host for a chosen period of time                   | Not implemented yet X |
+| Adding an api call for a new performance measurement                         | Not implemented yet X |
+| Return getInfoByHost in JSON                                                 | Operational √         |
 
 ## Admin panel
 
