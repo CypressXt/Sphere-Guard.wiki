@@ -12,3 +12,5 @@
 * The url of your api is the url of your SphereGuard administration panel
 * The api username can be see or create in the administraction panel in the "Api users & keys" menu
 * The api key is linked to a specific username, so you can manage it in the same menu in your admin panel
+
+3. Enjoy !
