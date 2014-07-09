@@ -1,2 +1,1 @@
-                                                                Clément Hampaï
-                                                                     2014
+Clément Hampaï ~ 2014
