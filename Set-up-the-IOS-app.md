@@ -6,4 +6,8 @@
 # Configuration
 1. Click on the top right button
  ![Home screen](https://lh6.googleusercontent.com/-o_XSuJzCF8s/U7zgSs--YjI/AAAAAAAACC0/CKWH4Z_jcZo/w499-h886-no/HomeScreen.png)
-2. You have here 3 information to fill for the app efficiency (The api url, the api username and the api key)
+2. You have here 3 information to fill for the app efficiency 
+(The api url, the api username and the api key)
+* The url of your api is the url of your SphereGuard administration panel
+* The api username can be see or create in the administraction panel in the "Api users & keys" menu
+* The api key is linked to a specific username, so you can manage it in the same menu in your admin panel
