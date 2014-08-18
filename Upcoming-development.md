@@ -30,7 +30,7 @@ You can follow here the (futur) development of Sphere-Guard
 
 | Feature                                                                                                  | Status                |
 | :------------------------------------------------------------------------------------------------------- |:----------------------|
-| Mobile frendly                                                                                          | Operational √         |
+| Mobile friendly                                                                                          | Operational √         |
 | Manage api users and key:                                                                                | Operational √         |
 | -- Refresh a user api's key                                                                              | Operational √         |
 | -- Delete a api's user                                                                                   | Operational √         |
