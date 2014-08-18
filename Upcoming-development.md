@@ -31,6 +31,7 @@ You can follow here the (futur) development of Sphere-Guard
 | Feature                                                                                                  | Status                |
 | :------------------------------------------------------------------------------------------------------- |:----------------------|
 | Manage api users and key:                                                                                | Operational √         |
+| Mobile frendly:                                                                                          | Operational √         |
 | -- Refresh a user api's key                                                                              | Operational √         |
 | -- Delete a api's user                                                                                   | Operational √         |
 | Manage your personnal information                                                                        | Operational √         |
