@@ -42,7 +42,7 @@ You can follow here the (futur) development of Sphere-Guard
 | -- Add a watched host                                                                                    | Operational √         |
 | -- Remove a watched host                                                                                 | Operational √         |
 | Display some global information about your domain                                                        | Not implemented yet X |
-| Display some statistics about your api's usage                                                           | Not implemented yet X |
+| Display some statistics about your api's usage                                                           | Operational √         |
 | First launch wizard                                                                                      | Operational √         |
 
 ---
