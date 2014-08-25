@@ -14,6 +14,7 @@ You can follow here the (futur) development of Sphere-Guard
 | Develope a mobile client application (Android)                  | Not implemented yet X |
 | Develope a mobile client application (Windows Phone)            | Not implemented yet X |
 | Manage to get normal volume information (not only lvm volume)   | Not implemented yet X |
+| Push farther the daemon (server side) development   | Not implemented yet X |
 
 ## API
 
