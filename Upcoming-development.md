@@ -47,4 +47,15 @@ You can follow here the (futur) development of Sphere-Guard
 | Display some statistics about your api's usage                                                           | Operational √         |
 | First launch wizard                                                                                      | Operational √         |
 
+## Mobile App
+
+| Feature                                                         | Status                |
+| :---------------------------------------------------------------|:----------------------|
+| Display all host's global informations                          | Operational √         |
+| Configure the api url, user and key                             | Operational √         |
+| Integrate some "How To"                                         | Operational √         |
+| Give the possibility to disable the Icloud sync                 | Not implemented yet X |
+| Get some push notification for temp or cpu usage warnings       | Not implemented yet X |
+| Optimize performance                                            | Operational √         |
+
 ---
