@@ -54,8 +54,8 @@ You can follow here the (futur) development of Sphere-Guard
 | Display all host's global informations                          | Operational √         |
 | Configure the api url, user and key                             | Operational √         |
 | Integrate some "How To"                                         | Operational √         |
-| Give the possibility to disable the Icloud sync                 | Not implemented yet X |
-| Get some push notification for temp or cpu usage warnings       | Not implemented yet X |
+| Give the possibility to disable the Icloud sync                 | Operational √         |
+| Get some push notification for temp or cpu usage warnings       | In progress...        |
 | Optimize performance for low speed networks                     | Not implemented yet X |
 
 ---
