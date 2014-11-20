@@ -29,23 +29,24 @@ You can follow here the (futur) development of Sphere-Guard
 
 ## Admin panel
 
-| Feature                                                                                                  | Status                |
+| Feature                                                                        | Status                |
 | :------------------------------------------------------------------------------------------------------- |:----------------------|
-| Mobile friendly                                                                                          | Operational √         |
-| Manage api users and key:                                                                                | Operational √         |
-| -- Refresh a user api's key                                                                              | Operational √         |
-| -- Delete a api's user                                                                                   | Operational √         |
-| Manage your personnal information                                                                        | Operational √         |
-| Manage your personnal information in AJAX                                                                | Not implemented yet X |
-| Log in with AJAX                                                                                         | Not implemented yet X |
-| Administrator authentication                                                                             | Operational √         |
-| Manage watched hosts:                                                                                    | Operational √         |
-| -- Add a watched host                                                                                    | Operational √         |
-| -- Remove a watched host                                                                                 | Operational √         |
-| Display some global information about your domain                                                        | Operational √         |
-| Display some charts about your domain                                                                    | Not implemented yet X |
-| Display some statistics about your api's usage                                                           | Operational √         |
-| First launch wizard                                                                                      | Operational √         |
+| Mobile friendly                                                                | Operational √         |
+| Develop an updater for the administration panel                                | In progress...        |
+| Manage api users and key:                                                      | Operational √         |
+| -- Refresh a user api's key                                                    | Operational √         |
+| -- Delete a api's user                                                         | Operational √         |
+| Manage your personnal information                                              | Operational √         |
+| Manage your personnal information in AJAX                                      | Not implemented yet X |
+| Log in with AJAX                                                               | Not implemented yet X |
+| Administrator authentication                                                   | Operational √         |
+| Manage watched hosts:                                                          | Operational √         |
+| -- Add a watched host                                                          | Operational √         |
+| -- Remove a watched host                                                       | Operational √         |
+| Display some global information about your domain                              | Operational √         |
+| Display some charts about your domain                                          | Not implemented yet X |
+| Display some statistics about your api's usage                                 | Operational √         |
+| First launch wizard                                                            | Operational √         |
 
 ## Mobile App
 
