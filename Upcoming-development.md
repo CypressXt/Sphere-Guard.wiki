@@ -10,6 +10,7 @@ You can follow here the (futur) development of Sphere-Guard
 | Set up a demo website                                           | Done √                |
 | Develope a mobile client application (IOS):                     | In progress ... |
 | -- Release the application on the App Store                     | Done √          |
+| -- Support the Watch                                          | Done √          |
 | -- Document the mobile application                              | In progress ...|
 | Develope a mobile client application (Android)                  | Not implemented yet X |
 | Develope a mobile client application (Windows Phone)            | Not implemented yet X |
