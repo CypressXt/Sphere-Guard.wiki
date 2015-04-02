@@ -8,13 +8,13 @@ You can follow here the (futur) development of Sphere-Guard
 | Publishing the MySQL database script                            | Done √                |
 | Document all the api's functions                                | Done √                |
 | Set up a demo website                                           | Done √                |
-| Develope a mobile client application (IOS):                     | In progress ... |
-| -- Release the application on the App Store                     | Done √          |
-| -- Support the Watch                                          | Done √          |
-| -- Document the mobile application                              | In progress ...|
+| Develope a mobile client application (IOS):                     | In progress ...       |
+| -- Release the application on the App Store                     | Done √                |
+| -- Support the Watch                                          | Done √                 |
+| -- Document the mobile application                              | In progress ...       |
 | Develope a mobile client application (Android)                  | Not implemented yet X |
 | Develope a mobile client application (Windows Phone)            | Not implemented yet X |
-| Manage to get normal volume information (not only lvm volume)   | Not implemented yet X |
+| Manage to get normal volume information (not only lvm volume)   | Done √                |
 | Push farther the daemon (server side) development               | In progress ...       |
 
 ## API
@@ -58,7 +58,7 @@ You can follow here the (futur) development of Sphere-Guard
 | Integrate some "How To"                                         | Operational √         |
 | Give the possibility to disable the Icloud sync                 | Operational √         |
 | Get some notification for temp or cpu usage warnings            | Operational √         |
-| Get real time notifications                                     | Not implemented yet X |
-| Optimize performance for low speed networks                     | Not implemented yet X |
+| Get real time notifications                                     | Designing ...         |
+| Optimize performance for low speed networks                     | Done √                |
 
 ---
